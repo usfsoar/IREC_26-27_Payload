@@ -7,3 +7,6 @@
 
 - `src/` contains payload subsystem source code.
 - `tests/` contains tests for the source code, organized to correspond with `src/`.
+- `docs/` contains project and design documentation.
+- `scripts/` contains utility scripts for development and maintenance.
+- `.github/workflows/` contains GitHub Actions workflow definitions.
