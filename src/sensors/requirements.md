@@ -1,0 +1,11 @@
+-SEN-001: The software shall collect the payload GPS position (latitude, longitude and altitude) from the onboard GPS.
+-SEN-002: The software shall receive the rocket GPS coordinates during descent.
+-SEN-003: The software shall provide the payload GPS position, the rocket GPS position and the payload heading to the tracking function.
+-SEN-004: The software shall read the 9-axis IMU for acceleration, orientation and heading.
+-SEN-005: The software shall sample the IMU at a set rate between 400 Hz and 1000 Hz.
+-SEN-006: The software shall read the barometric pressure sensor and calculate the estimated altitude.
+-SEN-007: The software shall calculate the vertical velocity from the sensor data.
+-SEN-008: The software shall apply an Exponential Moving Average (EMA) filter to the sensor readings that the state machine uses.
+-SEN-009: The software shall provide the current altitude, vertical velocity, acceleration, heading and tilt to the state machine and the motor control loop each cycle.
+-SEN-010: The software shall protect the shared sensor data with a reader-writer lock, so that no thread reads a part-written value.
+-SEN-011: While the state machine is in LAND, the software shall continue to collect GPS position data for recovery.
