@@ -1,11 +1,9 @@
 -MOT-001: The software shall control two motors: the yaw motor and the pitch motor.
--MOT-002: The software shall calculate the yaw command as the global azimuth to the rocket minus the payload heading.
--MOT-003: The software shall calculate the pitch command as the elevation angle to the rocket minus the payload tilt.
--MOT-004: The software shall drive the yaw motor to the yaw command and the pitch motor to the pitch command.
--MOT-005: The software shall limit the pitch command to a maximum of 90°.
--MOT-006: The software shall use modulo 360° arithmetic for the yaw command, to prevent cable binding.
--MOT-007: The software shall repeat the motor control loop for each new video frame.
--MOT-008: The software shall use the video centroid, IMU data, GPS data and flight state as inputs to the motor control loop.
--MOT-009: The software shall move each motor to its commanded angle with an error of no more than 1° and an overshoot of no more than 10 %.
--MOT-010: The software shall complete a commanded camera move in no more than 1 s.
--MOT-011: While the state machine is in LAND, the software shall stop all motor control.
+-MOT-002: The software shall drive the yaw motor to the yaw command and the pitch motor to the pitch command.
+-MOT-003: The software shall limit the pitch command to a maximum of 90°.
+-MOT-004: The software shall use modulo 360° arithmetic for the yaw command, to prevent cable binding.
+-MOT-005: The software shall repeat the motor control loop for each new video frame.
+-MOT-006: The software shall use the video centroid, IMU data, GPS data and flight state as inputs to the motor control loop.
+-MOT-007: The software shall move each motor to its commanded angle with an error of no more than 1° and an overshoot of no more than 10 %.
+-MOT-008: The software shall complete a commanded camera move in no more than 1 s.
+-MOT-009: While the state machine is in LAND, the software shall stop all motor control.

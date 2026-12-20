@@ -15,3 +15,5 @@
 -TRK-015: When the rocket is lost, the software shall find it again within 5 s.
 -TRK-016: The computer vision program shall detect the parachute in at least 95 % of frames when the parachute is at least 10 pixels wide.
 -TRK-017: The computer vision program shall use 66° horizontal and 41° vertical field-of-view values to convert a pixel error to an angle.
+-TRK-018: The software shall calculate the yaw command as the global azimuth to the rocket minus the payload heading.
+-TRK-019: The software shall calculate the pitch command as the elevation angle to the rocket minus the payload tilt.
