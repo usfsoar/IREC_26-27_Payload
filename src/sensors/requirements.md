@@ -9,3 +9,5 @@
 -SEN-009: The software shall provide the current altitude, vertical velocity, acceleration, heading and tilt to the state machine and the motor control loop each cycle.
 -SEN-010: The software shall protect the shared sensor data with a reader-writer lock, so that no thread reads a part-written value.
 -SEN-011: While the state machine is in LAND, the software shall continue to collect GPS position data for recovery.
+-SEN-012: The software shall record continuous video from payload separation to touchdown.
+-SEN-013: The software shall record video at 1920 × 1080 and shall give 960 × 540 frames to the computer vision program.

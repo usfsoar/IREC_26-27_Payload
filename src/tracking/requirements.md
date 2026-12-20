@@ -1,19 +1,17 @@
--TRK-001: The software shall record continuous video from payload separation to touchdown.
--TRK-002: The software shall record video at 1920 × 1080 and shall give 960 × 540 frames to the computer vision program.
--TRK-003: The software shall store the recorded video on the onboard microSD card.
--TRK-004: Before computer vision finds the rocket, the software shall calculate the first camera pointing direction from the rocket GPS position, the payload GPS position and the payload heading.
--TRK-005: While the software is in Search Mode, the computer vision program shall find the rocket’s parachute by -colour detection and shape detection.
--TRK-006: The computer vision program shall use image thresholding, morphological filtering and contour analysis -to find the parachute.
--TRK-007: The computer vision program shall calculate the shape, area and centroid of each candidate region in the frame.
--TRK-008: When the computer vision program confirms the parachute, the software shall change from Search Mode to -Target Retention.
--TRK-009: While the software is in Target Retention, it shall hold the parachute centroid about one third of the -way down the frame.
--TRK-010: While the software is in Target Retention, it shall use a PID controller to calculate the camera adjustment from the pixel error of the centroid.
--TRK-011: If the computer vision program does not find the rocket, then the software shall set the search direction from the rocket and payload GPS data.
--TRK-012: If the rocket is not in the camera field of view, then the software shall start a yaw–pitch raster scan.
--TRK-013: While the software does a raster scan, it shall hold each scan position long enough to process at least one video frame at each position.
--TRK-014: The software shall set the raster scan increments by test, to balance detection reliability against the time to find the rocket.
--TRK-015: If GPS data is lost, then the software shall start the raster scan within 3 s.
--TRK-016: If the rocket leaves the camera field of view during Target Retention, then the software shall change back to Search Mode.
--TRK-017: When the rocket is lost, the software shall find it again within 5 s.
--TRK-018: The computer vision program shall detect the parachute in at least 95 % of frames when the parachute is at least 10 pixels wide.
--TRK-019: The computer vision program shall use 66° horizontal and 41° vertical field-of-view values to convert a pixel error to an angle.
+-TRK-001: The software shall store the recorded video on the onboard microSD card.
+-TRK-002: Before computer vision finds the rocket, the software shall calculate the first camera pointing direction from the rocket GPS position, the payload GPS position and the payload heading.
+-TRK-003: While the software is in Search Mode, the computer vision program shall find the rocket’s parachute by -colour detection and shape detection.
+-TRK-004: The computer vision program shall use image thresholding, morphological filtering and contour analysis -to find the parachute.
+-TRK-005: The computer vision program shall calculate the shape, area and centroid of each candidate region in the frame.
+-TRK-006: When the computer vision program confirms the parachute, the software shall change from Search Mode to -Target Retention.
+-TRK-007: While the software is in Target Retention, it shall hold the parachute centroid about one third of the -way down the frame.
+-TRK-008: While the software is in Target Retention, it shall use a PID controller to calculate the camera adjustment from the pixel error of the centroid.
+-TRK-009: If the computer vision program does not find the rocket, then the software shall set the search direction from the rocket and payload GPS data.
+-TRK-010: If the rocket is not in the camera field of view, then the software shall start a yaw–pitch raster scan.
+-TRK-011: While the software does a raster scan, it shall hold each scan position long enough to process at least one video frame at each position.
+-TRK-012: The software shall set the raster scan increments by test, to balance detection reliability against the time to find the rocket.
+-TRK-013: If GPS data is lost, then the software shall start the raster scan within 3 s.
+-TRK-014: If the rocket leaves the camera field of view during Target Retention, then the software shall change back to Search Mode.
+-TRK-015: When the rocket is lost, the software shall find it again within 5 s.
+-TRK-016: The computer vision program shall detect the parachute in at least 95 % of frames when the parachute is at least 10 pixels wide.
+-TRK-017: The computer vision program shall use 66° horizontal and 41° vertical field-of-view values to convert a pixel error to an angle.
